@@ -1,0 +1,29 @@
+[
+    {
+        "scheme_id": "MJPJAY_001",
+        "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+        "state": "Maharashtra",
+        "description": "Health insurance scheme for families in Maharashtra.",
+        "coverage_limit": 150000,
+        "eligibility_criteria": {
+            "income_limit_max": 100000,
+            "ration_card_required": true,
+            "ration_card_colors": ["Yellow", "Orange"],
+            "aadhaar_required": true,
+            "state_resident": "Maharashtra"
+        },
+        "required_documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Income Certificate"
+        ],
+        "covered_treatments": [
+            "general surgery",
+            "cardiology",
+            "kidney surgery",
+            "oncology"
+        ],
+        "helpline": "155388",
+        "website": "https://www.jeevandayee.gov.in"
+    }
+]

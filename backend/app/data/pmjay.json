@@ -1,0 +1,28 @@
+[
+    {
+        "scheme_id": "PMJAY_001",
+        "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PMJAY)",
+        "description": "A national health protection scheme covering secondary and tertiary care hospitalization.",
+        "coverage_limit": 500000,
+        "eligibility_criteria": {
+            "income_limit_max": 500000,
+            "ration_card_required": true,
+            "aadhaar_required": true,
+            "target_group": "BPL (Below Poverty Line) families, SECC 2011 database listed families"
+        },
+        "required_documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "PMJAY E-Card (if already generated)"
+        ],
+        "covered_treatments": [
+            "general surgery",
+            "cardiology",
+            "kidney surgery",
+            "oncology",
+            "neurology"
+        ],
+        "helpline": "14555",
+        "website": "https://pmjay.gov.in"
+    }
+]
