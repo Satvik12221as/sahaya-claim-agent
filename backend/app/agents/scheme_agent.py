@@ -11,6 +11,7 @@ class SchemeAgent:
         
         pmjay_path = os.path.join(base_dir, "data", "pmjay.json")
         state_schemes_path = os.path.join(base_dir, "data", "state_schemes.json")
+        pdf_schemes_path = os.path.join(base_dir, "data", "pdf_schemes.json")
         
         self.schemes = []
         if os.path.exists(pmjay_path):
@@ -19,6 +20,10 @@ class SchemeAgent:
                 
         if os.path.exists(state_schemes_path):
             with open(state_schemes_path, "r") as f:
+                self.schemes.extend(json.load(f))
+
+        if os.path.exists(pdf_schemes_path):
+            with open(pdf_schemes_path, "r", encoding="utf-8") as f:
                 self.schemes.extend(json.load(f))
 
         # We will use a lightweight model for embeddings

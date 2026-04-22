@@ -1,0 +1,160 @@
+[
+    {
+        "scheme_id": "SCHEME_001",
+        "name": "Telangana Aarogyasri",
+        "state": "Telangana",
+        "description": "Cashless hospitalisation for BPL families in Telangana",
+        "coverage_limit": 500000,
+        "eligibility_criteria": {
+            "income_limit_max": 0,
+            "ration_card_required": true,
+            "ration_card_colors": [],
+            "aadhaar_required": false,
+            "state_resident": "Telangana"
+        },
+        "required_documents": [
+            "ration card",
+            "income certificate"
+        ],
+        "covered_treatments": [
+            "critical and tertiary procedures"
+        ],
+        "helpline": null,
+        "website": "ysraarogyasri.ap.gov.in"
+    },
+    {
+        "scheme_id": "SCHEME_002",
+        "name": "Cash Minister\u2019s Comprehensive Health Insurance Scheme (CMCHIS / Kalaignar Insurance)",
+        "state": "Tamil Nadu",
+        "description": "Free cashless medical and surgical treatment for families with annual income below a notified threshold",
+        "coverage_limit": 500000,
+        "eligibility_criteria": {
+            "income_limit_max": 72000,
+            "ration_card_required": true,
+            "ration_card_colors": [],
+            "aadhaar_required": false,
+            "state_resident": "Tamil Nadu"
+        },
+        "required_documents": [
+            "ration card",
+            "income certificate"
+        ],
+        "covered_treatments": [
+            "plasticsurgery",
+            "cardiothoracicsurgery",
+            "neurosurgery",
+            "oncology"
+        ],
+        "helpline": null,
+        "website": "cmchistn.com"
+    },
+    {
+        "scheme_id": "SCHEME_003",
+        "name": "Arogya Karnataka (Ayushman Bharat \u2013 Arogya Karnataka)",
+        "state": "Karnataka",
+        "description": "Universal health coverage scheme that converges earlier programmes",
+        "coverage_limit": 1500000,
+        "eligibility_criteria": {
+            "income_limit_max": 0,
+            "ration_card_required": false,
+            "ration_card_colors": [],
+            "aadhaar_required": true,
+            "state_resident": "Karnataka"
+        },
+        "required_documents": [
+            "Aadhaar card"
+        ],
+        "covered_treatments": [
+            "secondary/tertiary care"
+        ],
+        "helpline": null,
+        "website": "arogyakarnataka.g"
+    },
+    {
+        "scheme_id": "SCHEME_004",
+        "name": "Karunya Arogya Suraksha Padhathi (KASP\u2013 Ayushman Bharat KASP)",
+        "state": "Kerala",
+        "description": "Provides health insurance cover of \u20b9 5 lakh per family per year for secondary and tertiary hospitalisation",
+        "coverage_limit": 500000,
+        "eligibility_criteria": {
+            "income_limit_max": 0,
+            "ration_card_required": false,
+            "ration_card_colors": [],
+            "aadhaar_required": false,
+            "state_resident": "Kerala"
+        },
+        "required_documents": [],
+        "covered_treatments": [
+            "secondary and tertiary hospitalisation"
+        ],
+        "helpline": null,
+        "website": "sha.kerala.gov.in"
+    },
+    {
+        "scheme_id": "SCHEME_005",
+        "name": "Mukhyamantri Chiranjeevi Swasthya Bima Yojana / Mukhyamantri Ayushman Arogya Yojana",
+        "state": "Rajasthan",
+        "description": "Cashless health insurance cover reportedly up to about \u20b9 25 lakh per family per year",
+        "coverage_limit": 25000000,
+        "eligibility_criteria": {
+            "income_limit_max": 0,
+            "ration_card_required": true,
+            "ration_card_colors": [],
+            "aadhaar_required": false,
+            "state_resident": "Rajasthan"
+        },
+        "required_documents": [
+            "ration card",
+            "income status"
+        ],
+        "covered_treatments": [
+            "a wide range of conditions and surgeries"
+        ],
+        "helpline": null,
+        "website": "chiranjeeviapp.raja"
+    },
+    {
+        "scheme_id": "SCHEME_006",
+        "name": "Mukhyamantri Amrutum (MA)/ PMJAY - MA",
+        "state": "Gujarat",
+        "description": "Free cashless cover, historically around \u20b9 3\u20135 lakh per family per year and enhanced to \u20b9 10 lakh under the combined PMJAY - MA scheme",
+        "coverage_limit": 10000000,
+        "eligibility_criteria": {
+            "income_limit_max": 0,
+            "ration_card_required": true,
+            "ration_card_colors": [],
+            "aadhaar_required": false,
+            "state_resident": "Gujarat"
+        },
+        "required_documents": [
+            "ration/income documents"
+        ],
+        "covered_treatments": [
+            "serious illnesses and surgeries including organ transplants"
+        ],
+        "helpline": null,
+        "website": "myScheme MA pag MA portals"
+    },
+    {
+        "scheme_id": "SCHEME_007",
+        "name": "Mahatma Jyotiba (Jyotirao) Phule Jan Arogya Yojana (MJPJAY) integrated with PM - JAY",
+        "state": "Maharashtra",
+        "description": "Free cashless hospitalisation for identified secondary and tertiary conditions in empanelled hospitals",
+        "coverage_limit": 1500000,
+        "eligibility_criteria": {
+            "income_limit_max": 0,
+            "ration_card_required": true,
+            "ration_card_colors": [],
+            "aadhaar_required": false,
+            "state_resident": "Maharashtra"
+        },
+        "required_documents": [
+            "ration card"
+        ],
+        "covered_treatments": [
+            "secondary and tertiary conditions"
+        ],
+        "helpline": null,
+        "website": null
+    }
+]
