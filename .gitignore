@@ -50,3 +50,6 @@ htmlcov/
 # Caches
 .mypy_cache/
 .ruff_cache/
+
+# backend
+backend/.env
